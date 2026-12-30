@@ -1,220 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Esleytel LLC. | A Tech powered creative studio</title>
-
-    <meta
-      name="description"
-      content="Esleytel LLC. is a creative tech studio crafting digital experiences through websites, branding, and software solutions. Let's build your digital presence."
-    />
-
-    <meta
-      name="keywords"
-      content="Esleytel LLC, web development, branding, creative studio, UI UX design, mobile apps, tech agency USA"
-    />
-
-    <meta name="author" content="Esleytel LLC." />
-
-    <meta name="robots" content="index, follow" />
-
-    <!-- Open Graph for Social Sharing -->
-    <meta property="og:title" content="Esleytel LLC. | Creative Tech Studio" />
-    <meta
-      property="og:description"
-      content="We craft digital products that connect design, technology, and business."
-    />
-    <meta property="og:image" content="https://esleytel.space/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Esleytel LLC. – Web, Mobile & Branding Studio" />
-    <meta property="og:url" content="https://esleytel.space/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Esleytel LLC." />
-    <meta property="og:locale" content="en_US" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Esleytel LLC. | Creative Tech Studio" />
-    <meta
-      name="twitter:description"
-      content="Web & app development, branding, and creative digital solutions."
-    />
-    <meta name="twitter:image" content="https://esleytel.space/og-image.png" />
-    <meta name="twitter:image:alt" content="Esleytel LLC. – Web, Mobile & Branding Studio" />
-    <link rel="canonical" href="https://esleytel.space/" />
-
-    <!-- Favicon, app icons, browser UI color -->
-    <meta name="theme-color" content="#0a0a0a" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192x192.png" />
-    <link rel="apple-touch-icon" href="/icon-192x192.png" />
-
-    <!-- Fonts (Optimized: avoid duplicates) -->
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Hahmlet:wght@100..900&display=swap"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Hahmlet:wght@100..900&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Hahmlet:wght@100..900&display=swap"
-      />
-    </noscript>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Esleytel LLC.",
-        "url": "https://esleytel.space",
-        "logo": "https://esleytel.space/icon-512x512.png",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+1-929-256-4250",
-          "email": "helpdesk@esleytel.space",
-          "contactType": "customer service",
-          "areaServed": "US"
-        },
-        "sameAs": [
-          "https://www.facebook.com/esleytelllc",
-          "https://www.instagram.com/esleytelllc",
-          "https://x.com/esleytelllc",
-          "https://www.linkedin.com/company/esleytelllc",
-          "https://wa.me/19292564250"
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What services does Esleytel LLC. offer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We provide custom website development, mobile app development, UI/UX design, branding, CRM solutions, and tech consultancy."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Where is Esleytel LLC. based?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We are based in the United States and serve clients globally through digital-first collaboration."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I get a quote for my project?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Just call us at +1 929 256 4250 or WhatsApp us. We’ll get back with a custom quote after understanding your needs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you work with startups?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, we specialize in working with startups to build MVPs and launch digital products."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does it take to complete a website?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Typically 2–6 weeks, depending on complexity and features."
-            }
-          }
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.esleytel.space/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "About Us",
-            "item": "https://www.esleytel.space/about-us"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Services",
-            "item": "https://www.esleytel.space/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Portfolio",
-            "item": "https://www.esleytel.space/portfolio"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "Contact",
-            "item": "https://www.esleytel.space/contact"
-          }
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "itemListElement": [
-    {
-      "@type": "SiteNavigationElement",
-      "position": 1,
-      "name": "About Us",
-      "url": "https://esleytel.space/about-us"
-    },
-    {
-      "@type": "SiteNavigationElement",
-      "position": 2,
-      "name": "Portfolio",
-      "url": "https://esleytel.space/portfolio"
-    },{
-      "@type": "SiteNavigationElement",
-      "position": 2,
-      "name": "Services",
-      "url": "https://esleytel.space/service"
-    },
-    {
-      "@type": "SiteNavigationElement",
-      "position": 4,
-      "name": "Contact",
-      "url": "https://esleytel.space/contact-us"
-    }
-  ]
-}
-
-    </script>  <script type="module" crossorigin src="/assets/index-p8iNFay1.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DJK6OLwn.css">
-<link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
-
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Vault and Hardware as a Service | Esleytel LLC</title>
+<meta name="description" content="Esleytel gives your business a secure vault for every document, plus workstations, POS equipment and network gear for a monthly fee.">
+<link rel="canonical" href="https://esleytel.space/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Esleytel LLC">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Document Vault and Hardware as a Service | Esleytel LLC">
+<meta property="og:description" content="Esleytel gives your business a secure vault for every document, plus workstations, POS equipment and network gear for a monthly fee.">
+<meta property="og:url" content="https://esleytel.space/">
+<meta property="og:image" content="https://esleytel.space/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Esleytel: your documents and your hardware, managed">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07120D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.c6315ba7.css">
+<script type="module" src="/assets/site.9679efa0.js"></script>
+<script type="module" src="/assets/orbit.5b15d010.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Esleytel LLC","url":"https://esleytel.space/","logo":"https://esleytel.space/icon-512x512.png","description":"Esleytel gives your business a secure vault for every document, plus workstations, POS equipment and network gear for a monthly fee.","contactPoint":{"@type":"ContactPoint","telephone":"+1-929-256-4250","email":"support@esleytel.space","contactType":"customer service","areaServed":"US"},"sameAs":["https://www.facebook.com/esleytelllc","https://www.instagram.com/esleytelllc","https://x.com/esleytelllc","https://www.linkedin.com/company/esleytelllc"]}</script>
+</head>
+<body>
+<div class="c1"><main id="main"><section class="c2"><canvas class="snow c3" aria-hidden="true"></canvas><header class="c4"><a class="skip" href="#main">Skip to main content</a><a class="c5" href="/" aria-label="Esleytel LLC, home"><svg class="c6" width="32" height="21" viewBox="0 0 100 66" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 33H25"></path><path d="M34 9L56 33L34 57"></path><path d="M64 60H94"></path></g></svg><span class="c7"><span class="c8">esleytel</span><span class="c9">LLC</span></span></a><nav class="od ca" aria-label="Main"><a class="nv cb" href="/document-vault/">Document Vault</a><a class="nv cb" href="/haas/">HaaS</a><a class="nv cb" href="/pricing/">Pricing</a><a class="nv cb" href="#contact">Contact</a></nav><div class="od cc"><a class="btn btn-pd cd" href="https://esleytel.dev"><span class="bl">Log in<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a></div><button class="btn btn-od op ce" type="button" aria-label="Open menu" data-menu-open aria-haspopup="dialog"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#EEF4F0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></g></svg></button></header><div class="cf"><div class="cg"><h1 class="ch">Your <span class="ci">documents</span> and your <span class="ci">hardware</span>, <span class="ci">managed</span><span class="cur cj"></span></h1><p class="ck">Esleytel is a managed service provider for small and growing businesses. A secure vault for every file, and the workstations, point-of-sale equipment and network gear your team works on, each for a simple monthly fee.</p><div class="cl"><a class="btn btn-pd cm" href="mailto:support@esleytel.space?subject=Demo%20access%20request"><span class="bl">Request a demo<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a><a class="btn btn-od cm" href="#contact"><span class="bl">Talk to us<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a></div><ul class="cn"><li class="co"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg>Two-step sign-in</li><li class="co"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg>30-day Trash</li><li class="co"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg>Activity log</li></ul></div><div class="cp"><div class="cq" role="img" aria-label="App icons orbiting a rotating 3D cloud of technology icons"><div class="cr"><div class="cs"><div class="ct" aria-hidden="true"></div><div class="cu"><div class="spin cv"><div class="cw"><div class="spin cx"><div class="cy"><svg class="cz" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.017 4.313l55.333 -4.087c6.797 -0.583 8.543 -0.19 12.817 2.917l17.663 12.443c2.913 2.14 3.883 2.723 3.883 5.053v68.243c0 4.277 -1.553 6.807 -6.99 7.193L24.467 99.967c-4.08 0.193 -6.023 -0.39 -8.16 -3.113L3.3 79.94c-2.333 -3.113 -3.3 -5.443 -3.3 -8.167V11.113c0 -3.497 1.553 -6.413 6.017 -6.8z" fill="#ffffff"></path><path d="M61.35 0.227l-55.333 4.087C1.553 4.7 0 7.617 0 11.113v60.66c0 2.723 0.967 5.053 3.3 8.167l13.007 16.913c2.137 2.723 4.08 3.307 8.16 3.113l64.257 -3.89c5.433 -0.387 6.99 -2.917 6.99 -7.193V20.64c0 -2.21 -0.873 -2.847 -3.443 -4.733L74.167 3.143c-4.273 -3.107 -6.02 -3.5 -12.817 -2.917zM25.92 19.523c-5.247 0.353 -6.437 0.433 -9.417 -1.99L8.927 11.507c-0.77 -0.78 -0.383 -1.753 1.557 -1.947l53.193 -3.887c4.467 -0.39 6.793 1.167 8.54 2.527l9.123 6.61c0.39 0.197 1.36 1.36 0.193 1.36l-54.933 3.307 -0.68 0.047zM19.803 88.3V30.367c0 -2.53 0.777 -3.697 3.103 -3.893L86 22.78c2.14 -0.193 3.107 1.167 3.107 3.693v57.547c0 2.53 -0.39 4.67 -3.883 4.863l-60.377 3.5c-3.493 0.193 -5.043 -0.97 -5.043 -4.083zm59.6 -54.827c0.387 1.75 0 3.5 -1.75 3.7l-2.91 0.577v42.773c-2.527 1.36 -4.853 2.137 -6.797 2.137 -3.107 0 -3.883 -0.973 -6.21 -3.887l-19.03 -29.94v28.967l6.02 1.363s0 3.5 -4.857 3.5l-13.39 0.777c-0.39 -0.78 0 -2.723 1.357 -3.11l3.497 -0.97v-38.3L30.48 40.667c-0.39 -1.75 0.58 -4.277 3.3 -4.473l14.367 -0.967 19.8 30.327v-26.83l-5.047 -0.58c-0.39 -2.143 1.163 -3.7 3.103 -3.89l13.4 -0.78z" fill="#000000" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div></div><div class="c10"><div class="spin cv"><div class="cw"><div class="spin cx"><div class="c11"><svg class="cz" fill="#FFFFFF" width="100" height="100" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"></path></svg></div></div></div></div></div><div class="c12"><div class="spin cv"><div class="cw"><div class="spin cx"><div class="c13"><svg class="cz" width="100" height="100" viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z" fill="#0066da"></path><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z" fill="#00ac47"></path><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z" fill="#ea4335"></path><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z" fill="#00832d"></path><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z" fill="#2684fc"></path><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z" fill="#ffba00"></path></svg></div></div></div></div></div><div class="c14"><div class="spin cv"><div class="cw"><div class="spin cx"><div class="c15"><svg class="cz" width="100" height="100" viewBox="0 0 438.549 438.549"><path fill="currentColor" d="M409.132 114.573c-19.608-33.596-46.205-60.194-79.798-79.8-33.598-19.607-70.277-29.408-110.063-29.408-39.781 0-76.472 9.804-110.063 29.408-33.596 19.605-60.192 46.204-79.8 79.8C9.803 148.168 0 184.854 0 224.63c0 47.78 13.94 90.745 41.827 128.906 27.884 38.164 63.906 64.572 108.063 79.227 5.14.954 8.945.283 11.419-1.996 2.475-2.282 3.711-5.14 3.711-8.562 0-.571-.049-5.708-.144-15.417a2549.81 2549.81 0 01-.144-25.406l-6.567 1.136c-4.187.767-9.469 1.092-15.846 1-6.374-.089-12.991-.757-19.842-1.999-6.854-1.231-13.229-4.086-19.13-8.559-5.898-4.473-10.085-10.328-12.56-17.556l-2.855-6.57c-1.903-4.374-4.899-9.233-8.992-14.559-4.093-5.331-8.232-8.945-12.419-10.848l-1.999-1.431c-1.332-.951-2.568-2.098-3.711-3.429-1.142-1.331-1.997-2.663-2.568-3.997-.572-1.335-.098-2.43 1.427-3.289 1.525-.859 4.281-1.276 8.28-1.276l5.708.853c3.807.763 8.516 3.042 14.133 6.851 5.614 3.806 10.229 8.754 13.846 14.842 4.38 7.806 9.657 13.754 15.846 17.847 6.184 4.093 12.419 6.136 18.699 6.136 6.28 0 11.704-.476 16.274-1.423 4.565-.952 8.848-2.383 12.847-4.285 1.713-12.758 6.377-22.559 13.988-29.41-10.848-1.14-20.601-2.857-29.264-5.14-8.658-2.286-17.605-5.996-26.835-11.14-9.235-5.137-16.896-11.516-22.985-19.126-6.09-7.614-11.088-17.61-14.987-29.979-3.901-12.374-5.852-26.648-5.852-42.826 0-23.035 7.52-42.637 22.557-58.817-7.044-17.318-6.379-36.732 1.997-58.24 5.52-1.715 13.706-.428 24.554 3.853 10.85 4.283 18.794 7.952 23.84 10.994 5.046 3.041 9.089 5.618 12.135 7.708 17.705-4.947 35.976-7.421 54.818-7.421s37.117 2.474 54.823 7.421l10.849-6.849c7.419-4.57 16.18-8.758 26.262-12.565 10.088-3.805 17.802-4.853 23.134-3.138 8.562 21.509 9.325 40.922 2.279 58.24 15.036 16.18 22.559 35.787 22.559 58.817 0 16.178-1.958 30.497-5.853 42.966-3.9 12.471-8.941 22.457-15.125 29.979-6.191 7.521-13.901 13.85-23.131 18.986-9.232 5.14-18.182 8.85-26.84 11.136-8.662 2.286-18.415 4.004-29.263 5.146 9.894 8.562 14.842 22.077 14.842 40.539v60.237c0 3.422 1.19 6.279 3.572 8.562 2.379 2.279 6.136 2.95 11.276 1.995 44.163-14.653 80.185-41.062 108.068-79.226 27.88-38.161 41.825-81.126 41.825-128.906-.01-39.771-9.818-76.454-29.414-110.049z"></path></svg></div></div></div></div></div><div class="c16"><div class="spin cv"><div class="cw"><div class="spin cx"><div class="c17"><svg class="cz" width="100" height="100" viewBox="0 0 175.216 175.552" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="b" x1="85.915" x2="86.535" y1="32.567" y2="137.092" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#57d163"></stop><stop offset="1" stop-color="#23b33a"></stop></linearGradient><filter id="a" width="1.115" height="1.114" x="-.057" y="-.057" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.531"></feGaussianBlur></filter></defs><path d="m54.532 138.45 2.235 1.324c9.387 5.571 20.15 8.518 31.126 8.523h.023c33.707 0 61.139-27.426 61.153-61.135.006-16.335-6.349-31.696-17.895-43.251A60.75 60.75 0 0 0 87.94 25.983c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.312-6.179 22.558zm-40.811 23.544L24.16 123.88c-6.438-11.154-9.825-23.808-9.821-36.772.017-40.556 33.021-73.55 73.578-73.55 19.681.01 38.154 7.669 52.047 21.572s21.537 32.383 21.53 52.037c-.018 40.553-33.027 73.553-73.578 73.553h-.032c-12.313-.005-24.412-3.094-35.159-8.954zm0 0" fill="#b3b3b3" filter="url(#a)"></path><path d="m12.966 161.238 10.439-38.114a73.42 73.42 0 0 1-9.821-36.772c.017-40.556 33.021-73.55 73.578-73.55 19.681.01 38.154 7.669 52.047 21.572s21.537 32.383 21.53 52.037c-.018 40.553-33.027 73.553-73.578 73.553h-.032c-12.313-.005-24.412-3.094-35.159-8.954z" fill="#ffffff"></path><path d="M87.184 25.227c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.312-6.179 22.559 23.146-6.069 2.235 1.324c9.387 5.571 20.15 8.518 31.126 8.524h.023c33.707 0 61.14-27.426 61.153-61.135a60.75 60.75 0 0 0-17.895-43.251 60.75 60.75 0 0 0-43.235-17.929z" fill="url(#linearGradient1780)"></path><path d="M87.184 25.227c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.313-6.179 22.558 23.146-6.069 2.235 1.324c9.387 5.571 20.15 8.517 31.126 8.523h.023c33.707 0 61.14-27.426 61.153-61.135a60.75 60.75 0 0 0-17.895-43.251 60.75 60.75 0 0 0-43.235-17.928z" fill="url(#b)"></path><path d="M68.772 55.603c-1.378-3.061-2.828-3.123-4.137-3.176l-3.524-.043c-1.226 0-3.218.46-4.902 2.3s-6.435 6.287-6.435 15.332 6.588 17.785 7.506 19.013 12.718 20.381 31.405 27.75c15.529 6.124 18.689 4.906 22.061 4.6s10.877-4.447 12.408-8.74 1.532-7.971 1.073-8.74-1.685-1.226-3.525-2.146-10.877-5.367-12.562-5.981-2.91-.919-4.137.921-4.746 5.979-5.819 7.206-2.144 1.381-3.984.462-7.76-2.861-14.784-9.124c-5.465-4.873-9.154-10.891-10.228-12.73s-.114-2.835.808-3.751c.825-.824 1.838-2.147 2.759-3.22s1.224-1.84 1.836-3.065.307-2.301-.153-3.22-4.032-10.011-5.666-13.647" fill="#ffffff" fill-rule="evenodd"></path></svg></div></div></div></div></div><div class="c18"><canvas class="c19" id="app-orbit-cloud" width="400" height="400"></canvas></div><div class="c1a" aria-hidden="true"></div><div class="cu"><div class="spin c1b"><div class="c1c"><div class="spin c1d"><div class="c1e"><svg class="cz" width="100" height="100" viewBox="0 0 175.216 175.552" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="b" x1="85.915" x2="86.535" y1="32.567" y2="137.092" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#57d163"></stop><stop offset="1" stop-color="#23b33a"></stop></linearGradient><filter id="a" width="1.115" height="1.114" x="-.057" y="-.057" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.531"></feGaussianBlur></filter></defs><path d="m54.532 138.45 2.235 1.324c9.387 5.571 20.15 8.518 31.126 8.523h.023c33.707 0 61.139-27.426 61.153-61.135.006-16.335-6.349-31.696-17.895-43.251A60.75 60.75 0 0 0 87.94 25.983c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.312-6.179 22.558zm-40.811 23.544L24.16 123.88c-6.438-11.154-9.825-23.808-9.821-36.772.017-40.556 33.021-73.55 73.578-73.55 19.681.01 38.154 7.669 52.047 21.572s21.537 32.383 21.53 52.037c-.018 40.553-33.027 73.553-73.578 73.553h-.032c-12.313-.005-24.412-3.094-35.159-8.954zm0 0" fill="#b3b3b3" filter="url(#a)"></path><path d="m12.966 161.238 10.439-38.114a73.42 73.42 0 0 1-9.821-36.772c.017-40.556 33.021-73.55 73.578-73.55 19.681.01 38.154 7.669 52.047 21.572s21.537 32.383 21.53 52.037c-.018 40.553-33.027 73.553-73.578 73.553h-.032c-12.313-.005-24.412-3.094-35.159-8.954z" fill="#ffffff"></path><path d="M87.184 25.227c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.312-6.179 22.559 23.146-6.069 2.235 1.324c9.387 5.571 20.15 8.518 31.126 8.524h.023c33.707 0 61.14-27.426 61.153-61.135a60.75 60.75 0 0 0-17.895-43.251 60.75 60.75 0 0 0-43.235-17.929z" fill="url(#linearGradient1780)"></path><path d="M87.184 25.227c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.313-6.179 22.558 23.146-6.069 2.235 1.324c9.387 5.571 20.15 8.517 31.126 8.523h.023c33.707 0 61.14-27.426 61.153-61.135a60.75 60.75 0 0 0-17.895-43.251 60.75 60.75 0 0 0-43.235-17.928z" fill="url(#b)"></path><path d="M68.772 55.603c-1.378-3.061-2.828-3.123-4.137-3.176l-3.524-.043c-1.226 0-3.218.46-4.902 2.3s-6.435 6.287-6.435 15.332 6.588 17.785 7.506 19.013 12.718 20.381 31.405 27.75c15.529 6.124 18.689 4.906 22.061 4.6s10.877-4.447 12.408-8.74 1.532-7.971 1.073-8.74-1.685-1.226-3.525-2.146-10.877-5.367-12.562-5.981-2.91-.919-4.137.921-4.746 5.979-5.819 7.206-2.144 1.381-3.984.462-7.76-2.861-14.784-9.124c-5.465-4.873-9.154-10.891-10.228-12.73s-.114-2.835.808-3.751c.825-.824 1.838-2.147 2.759-3.22s1.224-1.84 1.836-3.065.307-2.301-.153-3.22-4.032-10.011-5.666-13.647" fill="#ffffff" fill-rule="evenodd"></path></svg></div></div></div></div></div><div class="c1f"><div class="spin c1b"><div class="c1c"><div class="spin c1d"><div class="c1g"><svg class="cz" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.017 4.313l55.333 -4.087c6.797 -0.583 8.543 -0.19 12.817 2.917l17.663 12.443c2.913 2.14 3.883 2.723 3.883 5.053v68.243c0 4.277 -1.553 6.807 -6.99 7.193L24.467 99.967c-4.08 0.193 -6.023 -0.39 -8.16 -3.113L3.3 79.94c-2.333 -3.113 -3.3 -5.443 -3.3 -8.167V11.113c0 -3.497 1.553 -6.413 6.017 -6.8z" fill="#ffffff"></path><path d="M61.35 0.227l-55.333 4.087C1.553 4.7 0 7.617 0 11.113v60.66c0 2.723 0.967 5.053 3.3 8.167l13.007 16.913c2.137 2.723 4.08 3.307 8.16 3.113l64.257 -3.89c5.433 -0.387 6.99 -2.917 6.99 -7.193V20.64c0 -2.21 -0.873 -2.847 -3.443 -4.733L74.167 3.143c-4.273 -3.107 -6.02 -3.5 -12.817 -2.917zM25.92 19.523c-5.247 0.353 -6.437 0.433 -9.417 -1.99L8.927 11.507c-0.77 -0.78 -0.383 -1.753 1.557 -1.947l53.193 -3.887c4.467 -0.39 6.793 1.167 8.54 2.527l9.123 6.61c0.39 0.197 1.36 1.36 0.193 1.36l-54.933 3.307 -0.68 0.047zM19.803 88.3V30.367c0 -2.53 0.777 -3.697 3.103 -3.893L86 22.78c2.14 -0.193 3.107 1.167 3.107 3.693v57.547c0 2.53 -0.39 4.67 -3.883 4.863l-60.377 3.5c-3.493 0.193 -5.043 -0.97 -5.043 -4.083zm59.6 -54.827c0.387 1.75 0 3.5 -1.75 3.7l-2.91 0.577v42.773c-2.527 1.36 -4.853 2.137 -6.797 2.137 -3.107 0 -3.883 -0.973 -6.21 -3.887l-19.03 -29.94v28.967l6.02 1.363s0 3.5 -4.857 3.5l-13.39 0.777c-0.39 -0.78 0 -2.723 1.357 -3.11l3.497 -0.97v-38.3L30.48 40.667c-0.39 -1.75 0.58 -4.277 3.3 -4.473l14.367 -0.967 19.8 30.327v-26.83l-5.047 -0.58c-0.39 -2.143 1.163 -3.7 3.103 -3.89l13.4 -0.78z" fill="#000000" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div></div><div class="c1h"><div class="spin c1b"><div class="c1c"><div class="spin c1d"><div class="c1i"><svg class="cz" fill="#FFFFFF" width="100" height="100" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"></path></svg></div></div></div></div></div><div class="c1j"><div class="spin c1b"><div class="c1c"><div class="spin c1d"><div class="c1k"><svg class="cz" width="100" height="100" viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z" fill="#0066da"></path><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z" fill="#00ac47"></path><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z" fill="#ea4335"></path><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z" fill="#00832d"></path><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z" fill="#2684fc"></path><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z" fill="#ffba00"></path></svg></div></div></div></div></div></div></div></div></div></div></section><div class="mid c1l"><section class="c1m"><div class="c1n"><div class="rv-kids c1o"><p class="c1p">What we do</p><h2 class="c1q">Documents and devices, looked after.</h2><p class="c1r">We do two things, and we do them properly: a secure place for your files, and the equipment your team works on.</p></div><div class="c1s"><article class="rv rv-pop rv-kids c1t"><div class="ico-row c1u"><span class="ico-pop c1v"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></g></svg></span><span class="tag-in c1w">Esleytel Vault</span></div><h3 class="c1x">Document Management System (DMS)</h3><p class="c1r">A secure web portal where your team logs in, then stores, finds and shares business documents. Every file in one place, findable in seconds.</p><ul class="c1y"><li class="c1z"><span class="rv rv-tick c20"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg></span><span>Libraries with clear access levels, so people only see what they should</span></li><li class="c1z"><span class="rv rv-tick c20"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg></span><span>Versions and history on every file</span></li><li class="c1z"><span class="rv rv-tick c20"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg></span><span>Two-step sign-in and an activity log</span></li></ul><div class="c21"><a class="lnk c22" href="/document-vault/">See the Document Vault<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></a></div></article><article class="rv rv-pop rv-kids rv-d2 c1t"><div class="ico-row c1u"><span class="ico-pop c1v"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14a1 1 0 0 1 1 1v9H4V6a1 1 0 0 1 1-1z"></path><path d="M2 19h20"></path></g></svg></span><span class="tag-in c1w">Devices</span></div><h3 class="c1x">Hardware as a Service (HaaS)</h3><p class="c1r">Workstations, point-of-sale equipment, network gear and devices for a monthly fee, set up, monitored and replaced by Esleytel. The equipment you need, one monthly price, no surprises.</p><ul class="c1y"><li class="c1z"><span class="rv rv-tick c20"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg></span><span>New equipment for your team, set up and ready to work</span></li><li class="c1z"><span class="rv rv-tick c20"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg></span><span>Monitored, with helpdesk support when something breaks</span></li><li class="c1z"><span class="rv rv-tick c20"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></g></svg></span><span>Replaced by us when it wears out or fails</span></li></ul><div class="c21"><a class="lnk c22" href="/haas/">See Hardware as a Service<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></a></div></article></div></div></section><section class="c23"><div class="c24"><div class="c25"><div class="rv-kids od c26"><p class="c1p">Esleytel Vault</p><h2 class="c27">Your company’s documents, in one vault</h2><p class="c28">Make a library for each team or topic, choose who can open it, and drop files in. Esleytel keeps every version and records every change.</p><div><a class="btn btn-o cm" href="/document-vault/"><span class="bl">See the Document Vault<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a></div></div><p class="op c1p">Esleytel Vault</p><h2 class="op c29">Your company’s documents, in one vault</h2><p class="op c28">Make a library for each team or topic, choose who can open it, and drop files in. Esleytel keeps every version and records every change.</p><ul class="rv-rows c2a"><li class="row-li c2b"><span class="tile c2c"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></g></svg></span><span>Libraries with five clear access levels</span></li><li class="row-li c2b"><span class="tile c2c"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path><path d="M12 7v5l3 2"></path></g></svg></span><span>Versions and history on every file</span></li><li class="row-li c2b"><span class="tile c2c"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0F3D2E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z"></path><path d="M8 11V8a4 4 0 0 1 8 0v3"></path><path d="M12 15v2"></path></g></svg></span><span>Two-step sign-in, sessions you can end, and an activity log</span></li></ul><div class="op"><a class="btn btn-o cm" href="/document-vault/"><span class="bl">See the Document Vault<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a></div></div></div><div class="shot-wide c1m"><picture><source media="(min-width:880px)" srcset="/img/vault-wide-d.webp"><img class="c2d" src="/img/vault-tall-p.webp" alt="The Esleytel Vault home screen" width="390" height="244" loading="lazy" decoding="async"></picture><video class="film" data-src="/img/vault-film.webm" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><button class="film-b" type="button" aria-label="Pause the animation" hidden><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"></path></svg></button></div></section></div><section class="c2" id="contact"><canvas class="snow c3" aria-hidden="true"></canvas><div class="c2e"><div class="c26"><p class="c2f">Contact</p><h2 class="c2g">Ready when <span class="ci">you are.</span></h2><p class="c2h">Ask for access to our demo vault and try it yourself, or talk to us about equipment for your team.</p><div class="c2i"><a class="btn btn-pd cm" href="mailto:support@esleytel.space?subject=Demo%20access%20request"><span class="bl">Request a demo<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a></div></div><div class="c2j"><a class="crow c2k" href="mailto:support@esleytel.space"><span class="c2l"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z"></path><path d="M3.5 7.5l8.5 6 8.5-6"></path></g></svg></span><span class="c2m"><span class="c2n">Email</span><span class="c2o">support@esleytel.space</span></span><span class="c2p"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a><a class="crow c2k" href="tel:+19292564250"><span class="c2l"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.8 4.5-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2 4.5 1.8V19a1 1 0 0 1-1 1A15.5 15.5 0 0 1 4 5a1 1 0 0 1 1-1z"></path></g></svg></span><span class="c2m"><span class="c2n">Call</span><span class="c2o">+1 929 256 4250</span></span><span class="c2p"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a><a class="crow c2k" href="https://wa.me/19292564250"><span class="c2l"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"></path><path d="M9 10c.5 2 2 3.5 4 4"></path></g></svg></span><span class="c2m"><span class="c2n">WhatsApp Business</span><span class="c2o">Message us</span></span><span class="c2p"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a></div></div></section></main><footer class="c2q"><div class="c2r"><div class="c2s"><div class="c2t"><a class="c5" href="/" aria-label="Esleytel LLC, home"><svg width="34" height="22" viewBox="0 0 100 66" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 33H25"></path><path d="M34 9L56 33L34 57"></path><path d="M64 60H94"></path></g></svg><span class="c7"><span class="c2u">esleytel</span><span class="c2v">LLC</span></span></a><p class="c2w">Your documents and your hardware, managed.</p><a class="btn btn-od c2x" href="https://esleytel.dev"><span class="bl">Log in to your vault<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a><ul class="c2y"><li><a class="crow c2z" href="https://www.facebook.com/esleytelllc" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#DCEFE4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6v4h3v8h4v-8h3l1-4h-4V6.5c0-.3.2-.5.5-.5H15z"></path></g></svg></a></li><li><a class="crow c2z" href="https://www.instagram.com/esleytelllc" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#DCEFE4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4z"></path><path d="M16 12a4 4 0 1 1-8 0a4 4 0 0 1 8 0"></path><path d="M17.5 6.5h.01"></path></g></svg></a></li><li><a class="crow c2z" href="https://x.com/esleytelllc" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#DCEFE4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4l12 16h-4z"></path><path d="M20 4l-6.5 7"></path><path d="M4 20l6.5-7"></path></g></svg></a></li><li><a class="crow c2z" href="https://www.linkedin.com/company/esleytelllc" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#DCEFE4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9v11"></path><path d="M6 5.5h.01"></path><path d="M11 9v11"></path><path d="M11 13a3 3 0 0 1 6 0v7"></path></g></svg></a></li></ul></div><nav class="c30" aria-label="Company"><p class="c2f">Company</p><div class="c2j"><a class="nv c31" href="#contact">Contact</a><a class="nv c31" href="/help/">Help</a></div></nav><nav class="c30" aria-label="Document Vault"><p class="c2f">Document Vault</p><div class="c2j"><a class="nv c31" href="/document-vault/">Overview</a><a class="nv c31" href="/pricing/">Pricing</a><a class="nv c31" href="https://esleytel.dev">Log in</a></div></nav><nav class="c30" aria-label="Hardware as a Service"><p class="c2f">Hardware as a Service</p><div class="c2j"><a class="nv c31" href="/haas/">Overview</a><a class="nv c31" href="/haas/#fee">Pricing</a></div></nav></div><div class="c32"><span>© 2026 Esleytel LLC. All rights reserved.</span><div class="c33"><a class="nv c34" href="/privacy-policy/">Privacy Policy</a><a class="nv c34" href="/terms-of-service/">Terms of Service</a></div></div></div></footer></div><dialog class="menu c35" id="menu" aria-label="Menu"><canvas class="snow c3" aria-hidden="true"></canvas><header class="c36"><a class="c5" href="/" aria-label="Esleytel LLC, home"><svg width="28" height="18" viewBox="0 0 100 66" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 33H25"></path><path d="M34 9L56 33L34 57"></path><path d="M64 60H94"></path></g></svg><span class="c7"><span class="c37">esleytel</span><span class="c38">LLC</span></span></a><button class="btn btn-od ce" type="button" aria-label="Close menu" data-menu-close><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#EEF4F0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></g></svg></button></header><nav class="c39" aria-label="Main"><div class="c3a"><a class="mn-in crow c3b" href="/document-vault/"><span class="c3c"><span class="c3d">Document Vault</span><span class="c3e">Secure files for your whole team</span></span><span class="c3f"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a><a class="mn-in crow c3g" href="/haas/"><span class="c3c"><span class="c3d">HaaS</span><span class="c3e">Hardware as a Service, for a monthly fee</span></span><span class="c3f"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a><a class="mn-in crow c3h" href="/pricing/"><span class="c3c"><span class="c3d">Pricing</span><span class="c3e">Three storage sizes for your vault</span></span><span class="c3f"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a><a class="mn-in crow c3i" href="#contact"><span class="c3c"><span class="c3d">Contact</span><span class="c3e">Email, call or WhatsApp</span></span><span class="c3f"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></a></div><a class="mn-in nv c3j" href="/help/">Help and support<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#8FD1AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></a></nav><div class="c3k"><div class="mn-in c3l"><a class="btn btn-pd c3m" href="mailto:support@esleytel.space?subject=Demo%20access%20request"><span class="bl">Request a demo<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a><a class="btn btn-od c3m" href="https://esleytel.dev"><span class="bl">Log in<span class="ba" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></g></svg></span></span></a></div><div class="mn-in c3n"><a class="nv c3o" href="mailto:support@esleytel.space">support@esleytel.space</a><a class="nv c3o" href="tel:+19292564250">+1 929 256 4250</a></div></div></dialog>
+</body>
 </html>
