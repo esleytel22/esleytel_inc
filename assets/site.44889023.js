@@ -1,6 +1,6 @@
-/* Behavior shared by every page. Pages read and work without it. */
+/* Behavior shared by every page. Pages read and work without it.
+   Everything moves for everyone, also where the computer asks for less motion (owner, December 30, 2026). */
 document.documentElement.classList.add("js");
-const still = matchMedia("(prefers-reduced-motion: reduce)");
 const wide = matchMedia("(min-width: 880px)");
 /* the size of the layout, set in build.mjs */
 const SIZE = {"desktop":0.8,"phone":1};
@@ -57,11 +57,10 @@ document.querySelectorAll("canvas.snow").forEach((canvas) => {
   const sync = () => {
     cancelAnimationFrame(raf);
     raf = 0;
-    if (seen && !still.matches) { last = performance.now(); raf = requestAnimationFrame(tick); }
+    if (seen) { last = performance.now(); raf = requestAnimationFrame(tick); }
   };
   new ResizeObserver(size).observe(canvas);
   new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; sync(); }).observe(canvas);
-  still.addEventListener("change", sync);
 });
 
 /* ---------- the film of the Vault app: computers only, while it is on the screen ---------- */
@@ -70,7 +69,7 @@ document.querySelectorAll("video.film").forEach((film) => {
   const icon = button.querySelector("path");
   let seen = false, paused = false;
   const sync = () => {
-    const can = wide.matches && !still.matches;
+    const can = wide.matches;
     button.hidden = !can || !film.classList.contains("on");
     if (!can) film.classList.remove("on");
     if (can && seen && !paused) {
@@ -87,7 +86,6 @@ document.querySelectorAll("video.film").forEach((film) => {
   });
   new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; sync(); }, { threshold: 0.3 }).observe(film.parentElement);
   wide.addEventListener("change", sync);
-  still.addEventListener("change", sync);
 });
 
 /* ---------- the ring carried from number 1 to 2 to 3 ---------- */
@@ -126,7 +124,7 @@ document.querySelectorAll(".s-cont").forEach((cont) => {
     queued = false;
     if (!ring) return;
     const y = cont.getBoundingClientRect().top + top;
-    const q = still.matches ? 1 : Math.max(0, Math.min(1, (innerHeight / 2 - y) / T));
+    const q = Math.max(0, Math.min(1, (innerHeight / 2 - y) / T));
     let i = 1;
     while (i < 6 && q > stops[i].q) i++;
     const a = stops[i - 1], b = stops[i];
@@ -142,14 +140,13 @@ document.querySelectorAll(".s-cont").forEach((cont) => {
     ring.style.transform = "translate(" + (p[0] - radius).toFixed(1) + "px," + (p[1] - radius).toFixed(1) + "px)";
     line.style.strokeDashoffset = 1 - d / stops.total;
     const reached = innerHeight / 2 - y;
-    nums.forEach((n, k) => n.classList.toggle("on", still.matches || reached >= stops[[0, 3, 6][k]].q * T - 12 * K));
+    nums.forEach((n, k) => n.classList.toggle("on", reached >= stops[[0, 3, 6][k]].q * T - 12 * K));
   };
   const queue = () => { if (!queued) { queued = true; requestAnimationFrame(move); } };
 
   new ResizeObserver(layout).observe(cont);
   addEventListener("scroll", queue, { passive: true });
   addEventListener("resize", queue);
-  still.addEventListener("change", queue);
 });
 
 /* ---------- phone menu ---------- */

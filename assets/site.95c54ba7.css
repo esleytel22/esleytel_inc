@@ -31,7 +31,7 @@ summary:focus-visible,summary.is-focus{border-radius:calc(var(--u)*4)}
 @media (hover:hover){.btn:hover .bl:has(.ba){transform:translateX(calc(var(--u)*-11))}.btn:hover .ba{opacity:1;transform:none}}.btn.is-hover .bl:has(.ba){transform:translateX(calc(var(--u)*-11))}.btn.is-hover .ba{opacity:1;transform:none}.btn.is-active .bl:has(.ba){transform:translateX(calc(var(--u)*-11))}.btn.is-active .ba{opacity:1;transform:none}
 .btn,.crow,.lnk,.nv{cursor:pointer}
 footer .nv{align-self:flex-start}.nv.mn-in{width:fit-content}
-@media (prefers-reduced-motion:no-preference){.btn,.nv,.lnk,.crow,summary,.lnk svg,.nv svg,.crow svg{transition:background-color .2s ease,border-color .2s ease,color .2s ease,opacity .2s ease,transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s ease}.btn{transition:background-color .2s ease,border-color .2s ease,border-radius .35s cubic-bezier(.22,1,.36,1),transform .2s cubic-bezier(.22,1,.36,1)}.bl,.ba{transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .2s ease}}
+@media all{.btn,.nv,.lnk,.crow,summary,.lnk svg,.nv svg,.crow svg{transition:background-color .2s ease,border-color .2s ease,color .2s ease,opacity .2s ease,transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s ease}.btn{transition:background-color .2s ease,border-color .2s ease,border-radius .35s cubic-bezier(.22,1,.36,1),transform .2s cubic-bezier(.22,1,.36,1)}.bl,.ba{transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .2s ease}}
 ::selection{background:#B4E2CA;color:#0B1A14}
 .cur{animation:blink 1.2s steps(1) infinite}
 .skip{position:absolute;left:calc(var(--u)*-9999);top:calc(var(--u)*12);z-index:10;padding:calc(var(--u)*10) calc(var(--u)*16);border-radius:calc(var(--u)*12);background:#8FD1AE;color:#0B1A14;font:600 calc(var(--u)*15) Inter,sans-serif;text-decoration:none;white-space:nowrap}
@@ -60,7 +60,7 @@ details[open] .chev{transform:rotate(180deg)}
 @keyframes hi-in{from{opacity:0;transform:translateY(calc(var(--u)*36))}}
 @keyframes hi-win{from{opacity:0;transform:translateY(calc(var(--u)*80)) scale(.96)}}
 @keyframes s-on{from{opacity:.25}}
-@media (prefers-reduced-motion: no-preference){
+@media all{
 .hi{animation:hi-in .8s cubic-bezier(.2,.7,.2,1) both}
 .hi-1{animation-delay:.1s}
 .mt-run{animation:mt-run 2.6s cubic-bezier(.45,0,.35,1) infinite}
@@ -130,16 +130,12 @@ li:has(>.rv-tick):nth-child(4){animation-range:entry 50% entry 100%}
 .ox .rv-tick,.ox .rv-tick path{animation:none !important}
 }
 }
-@media (prefers-reduced-motion: reduce){
-.cur{animation:none}
-}
+
 /* rules the canvas did not need */
 html{font-size:calc(var(--u)*16);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 html.menu-open{overflow:hidden}
 .spin{animation:spin 20s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.spin{animation:none}}
 .shot-wide{position:relative;overflow:hidden;aspect-ratio:1440/900}
 /* on computers the whole app always fits on the screen: as wide as the page, but never taller than the window */
 @media (min-width:880px){.shot-wide{aspect-ratio:2;width:min(100% - calc(var(--u)*80),max(calc(var(--u)*1000),(100svh - calc(var(--u)*60))*2));margin:0 auto calc(var(--u)*60);box-sizing:border-box;border:1px solid #B9D3C5;border-radius:calc(var(--u)*12);box-shadow:0 calc(var(--u)*12) calc(var(--u)*40) rgba(11,26,20,.12)}}
